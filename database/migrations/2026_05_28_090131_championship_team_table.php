@@ -15,6 +15,9 @@ return new class extends Migration
         Schema::create('championship_team', function (Blueprint $table){
             $table->id();
 
+            $table->string('championship');
+            $table->string('team');
+
             $table->foreignId('championship_id')
                 ->constrained()
                 ->onDelete('cascade');

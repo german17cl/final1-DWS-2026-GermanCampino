@@ -25,54 +25,56 @@ class DatabaseSeeder extends Seeder
         ]);
 
         DB::table('championship_team')->insert([
-            [
-                'championship' => 'Euskal Kopa 2025 ',
-                'team' => 'Bilbao Basket ',
-                'points' => '18',
-                'Oharra' => '',
-            ],
-            [
-                'championship' => 'Euskal Kopa 2025 ',
-                'team' => 'Baskonia Stars ',
-                'points' => '24',
-                'Oharra' => 'En 2 campeonatos',
-            ],
-            [
-                'championship' => 'Euskal Kopa 2025 ',
-                'team' => 'San Miguel Riders ',
-                'points' => '12',
-                'Oharra' => '',
-            ],
-            [
-                'championship' => 'Euskal Kopa 2025 ',
-                'team' => 'Donostia Lions ',
-                'points' => '9',
-                'Oharra' => 'En 2 campeonatos',
-            ],
-            [
-                'championship' => 'Liga Vasca 2025 ',
-                'team' => 'Baskonia Stars ',
-                'points' => '30',
-                'Oharra' => 'En 2 campeonatos',
-            ],
-            [
-                'championship' => 'Liga Vasca 2025 ',
-                'team' => 'Lagun Aro Eagles ',
-                'points' => '21',
-                'Oharra' => '',
-            ],
-            [
-                'championship' => 'Liga Vasca 2025 ',
-                'team' => 'Donostia Lions ',
-                'points' => '15',
-                'Oharra' => 'En 2 campeonatos',
-            ],
-            [
-                'championship' => 'Liga Vasca 2025 ',
-                'team' => 'Irun Thunder',
-                'points' => '27',
-                'Oharra' => '',
-            ],
+            // [
+            //     'championship_id'=> 1,
+            //     'team_id' => 1,
+            //     'championship' => 'Euskal Kopa 2025 ',
+            //     'team' => 'Bilbao Basket ',
+            //     'points' => '18',
+                
+            // ],
+            // [
+            //     'championship' => 'Euskal Kopa 2025 ',
+            //     'team' => 'Baskonia Stars ',
+            //     'points' => '24',
+                
+            // ],
+            // [
+            //     'championship' => 'Euskal Kopa 2025 ',
+            //     'team' => 'San Miguel Riders ',
+            //     'points' => '12',
+                
+            // ],
+            // [
+            //     'championship' => 'Euskal Kopa 2025 ',
+            //     'team' => 'Donostia Lions ',
+            //     'points' => '9',
+                
+            // ],
+            // [
+            //     'championship' => 'Liga Vasca 2025 ',
+            //     'team' => 'Baskonia Stars ',
+            //     'points' => '30',
+            //     'Oharra' => 'En 2 campeonatos',
+            // ],
+            // [
+            //     'championship' => 'Liga Vasca 2025 ',
+            //     'team' => 'Lagun Aro Eagles ',
+            //     'points' => '21',
+                
+            // ],
+            // [
+            //     'championship' => 'Liga Vasca 2025 ',
+            //     'team' => 'Donostia Lions ',
+            //     'points' => '15',
+                
+            // ],
+            // [
+            //     'championship' => 'Liga Vasca 2025 ',
+            //     'team' => 'Irun Thunder',
+            //     'points' => '27',
+                
+            // ],
 
         ]);
 
