@@ -9,10 +9,10 @@
 </head>
 <body class="bg-gray-100 p-10">
 
-    <!-- <a href="{{ route('championship.create') }}"
+    <a href="{{ route('championship.create') }}"
     class="bg-green-500 text-white px-4 py-2 rounded inline-block mb-4">
          Nuevo campeonato
-    </a> -->
+    </a>
 
     <h1 class="text-4xl font-bold mb-8">
         Buscar campeonato
@@ -22,18 +22,24 @@
 
 <form method="GET" action="{{ route('championship.index') }}" class="mb-6 grid grid-cols-1 md:grid-cols-4 gap-2">
 
-        <!-- {{-- BUSCADOR TEXTO --}}
+        {{-- BUSCADOR TEXTO --}}
         <input type="text"
             name="search"
             value="{{ request('search') }}"
-            placeholder="Buscar por nombre"
-            class="p-2 border rounded col-span-1 md:col-span-2">
+            placeholder="Busca por nombre del campeonato o por Ciudad"
+            style='width:500px;'>
 
-       <input type="text"
-            name="search"
-            value="{{ request('search') }}"
-            placeholder="Ciudad"
-            class="p-2 border rounded col-span-1 md:col-span-2"> -->
+        
+
+       <select name="sports" class="p-2 border rounded">
+            <option value="">Todos los deportes</option>
+            @foreach(\App\Models\Championship::all() as $championship)
+                <option value="{{ $championship->id }}"
+                    {{ request('championship') == $championship->id ? 'selected' : '' }}>
+                    {{ $championship->sport }}
+                </option>
+            @endforeach
+        </select>
 
         
 
@@ -79,9 +85,22 @@
                     {{ $championship->end_date }}
                 </p>
 
-                
+                 <a href="{{ route('championships.show', $championship->id) }}"
+                    class="inline-block mt-4 bg-blue-500 text-white px-4 py-2 rounded">
+                    Ver equipos
+                </a>
 
                
+                <form method="POST" action="{{ route('championship.destroy', $championship->id) }}"
+                    onsubmit="return confirm('¿Estás seguro de que quieres eliminar este campeonato?')">
+                    @csrf
+                    @method('DELETE')
+
+                    <button class="bg-red-500 text-white px-3 py-1 rounded mt-2">
+                        Eliminar
+                    </button>
+
+                </form>
 
                
                 
